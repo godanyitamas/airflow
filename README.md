@@ -3,23 +3,7 @@ An Apache Airflow pipeline that extracts 5-day weather forecast data from the Op
 
 ## Project Structure
 
-```
-airflow/
-├── dags/
-│   └── weather_etl.py                   # DAG definition
-├── include/
-│   ├── hooks/
-│   │   └── openweather_hook.py          # OpenWeather API connection
-│   └── etl/
-│       └── openweather_etl_functions.py # Extract, transform, load logic
-├── logs/
-├── plugins/
-├── config/
-├── docker-compose.yaml
-├── Dockerfile
-├── requirements.txt
-└── .env
-```
+<img width="700" alt="flowchart_openweather" src="https://github.com/user-attachments/assets/b510bdc7-c884-47df-8cc5-0be291fcad6d" />
 
 ## Extract
 Calls the OpenWeather 5-day forecast API for Sartrouville, Paris, Lyon, Marseille, Toulouse. Returns 40 data points at 3-hour intervals covering temperature, humidity, pressure, wind, and precipitation probability.
